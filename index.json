@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: القانون والدساتير - نصوص UTF-8",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 421,
- "total_bytes": 26526263,
+ "total_books": 424,
+ "total_bytes": 28361703,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 0,
@@ -12,9 +12,21 @@
  "sections": [
   {
    "name": "_",
-   "books": 3,
-   "bytes": 1659806,
+   "books": 4,
+   "bytes": 2328782,
    "files": [
+    {
+     "title": "02 Note De Présentation Ar 231021 170233",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 380311,
+     "bytes": 668976,
+     "section": "law",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-note-de-presentation-ar-231021-170233-35365.txt"
+    },
     {
      "title": "١",
      "author": "",
@@ -2894,6 +2906,25 @@
    ]
   },
   {
+   "name": "k",
+   "books": 1,
+   "bytes": 1067291,
+   "files": [
+    {
+     "title": "كتب في أصول القانون (المدخل لعلم القانون)",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 604370,
+     "bytes": 1067291,
+     "section": "law",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktb-fy-aswl-alqanwn-almdkhl-lalm-alqanwn-38268.txt"
+    }
+   ]
+  },
+  {
    "name": "l",
    "books": 5,
    "bytes": 52520,
@@ -3672,8 +3703,8 @@
   },
   {
    "name": "q",
-   "books": 96,
-   "bytes": 5238325,
+   "books": 97,
+   "bytes": 5337498,
    "files": [
     {
      "title": "القانون عدد 36 المؤرخ في 24 فيفري 1994 والمتعلق بالملكية الأدبية والفنية (تونس)",
@@ -4370,6 +4401,18 @@
      "section": "القانون",
      "collection": "wikisource-ar-law-math-diwans",
      "path": "q/qanwn-qma-alghsh-waltdlys-swrya-16039.txt"
+    },
+    {
+     "title": "قانون رقم 07 06 يتعلق بتسيير المساحات الخضراء وحمايتها وتنميتها.",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 57735,
+     "bytes": 99173,
+     "section": "law",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "q/qanwn-rqm-07-06-ytalq-btsyyr-almsahat-alkhdra-whmaytha-wtnmy-40611.txt"
     },
     {
      "title": "قانون رقم 1 لسنة 2000 - مصر",
